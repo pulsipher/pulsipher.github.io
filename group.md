@@ -25,42 +25,6 @@ banner_color: style5
 			</div>
 		</div>
 	</section>
-	<section id="Stefan">
-		<a href="https://linkedin.com/in/stefan-mazzadi" class="image">
-			<img src="{% link assets/images/stefan.jpg %}" alt="" data-position="center center" />
-		</a>
-		<div class="content">
-			<div class="inner">
-				<header class="major">
-					<h3>Stefan Mazzadi</h3>
-				</header>
-				<p><i>MASc Student (Sept 2024 to Present)</i></p>
-				<p>My research focuses on developing optimization-based production scheduling tools and decision-support systems for industrial manufacturing operations, with interests including generalized disjunctive programming, mixed-integer programming, and hierarchical multi-objective optimization. My broader work spans computational optimization across multiple domains, including contributions to <a href="https://doi.org/10.1016/j.compchemeng.2025.109145">event-constrained programming</a> and sustainable agriculture through <a href="https://doi.org/10.1016/j.cep.2025.110446">optimized hydroponic operating strategies</a>. </p>
-				<p>Contact me at <a href="mailto:smazzadi@uwaterloo.ca">smazzadi@uwaterloo.ca</a></p>
-				<ul class="actions">
-					<li><a href="https://linkedin.com/in/stefan-mazzadi/" class="button">Profile</a></li>
-				</ul>
-			</div>
-		</div>
-		</section>
-	<section id="Evelyn">
-		<a href="https://linkedin.com/in/egondosi/" class="image">
-			<img src="{% link assets/images/evelyn.jpg %}" alt="" data-position="center center" />
-		</a>
-		<div class="content">
-			<div class="inner">
-				<header class="major">
-					<h3>Evelyn Gondosiswanto</h3>
-				</header>
-				<p><i>MASc Student (Sept 2024 to Present)</i></p>
-				<p>My research focuses on developing computational methods and tools for <a href="research/infiniteopt.html">infinite-dimensional optimization</a>, with interests including nonlinear model predictive control, <a href="https://doi.org/10.1016/j.dche.2025.100236">generalized disjunctive programming</a> and <a href="https://doi.org/10.1016/j.dche.2025.100236">GPU-accelerated optimization</a>. </p>
-				<p>Contact me at <a href="mailto:egondosi@uwaterloo.ca">egondosi@uwaterloo.ca</a></p>
-				<ul class="actions">
-					<li><a href="https://linkedin.com/in/egondosi/" class="button">Profile</a></li>
-				</ul>
-			</div>
-		</div>
-	</section>
 	<section id="Fateme">
 		<a href="https://linkedin.com/in/fateme-mohammadi-08204b186/" class="image">
 			<img src="{% link assets/images/fateme.jpg %}" alt="" data-position="center center" />
@@ -183,6 +147,70 @@ banner_color: style5
 				<p>Contact me at <a href="mailto:dpalladi@uwaterloo.ca">dpalladi@uwaterloo.ca</a></p>
 				<ul class="actions">
 					<li><a href="https://ca.linkedin.com/in/daniele-palladino" class="button">Profile</a></li>
+				</ul>
+			</div>
+		</div>
+	</section>
+	<section id="Natalie">
+		<a href="https://www.linkedin.com/in/natalie-leung-642143212/" class="image">
+			<img src="{% link assets/images/natalie.jpg %}" alt="" data-position="center center" />
+		</a>
+		<div class="content">
+			<div class="inner">
+				<header class="major">
+					<h3>Natalie Leung</h3>
+				</header>
+				<p><i>MASc Student (Sept 2026 to Present)</i></p>
+				<p>Dynamic Flux Balance Analysis is a metabolic modeling method that simulates how cellular metabolism, biomass, and extracellular concentrations change over time. My research focuses on looking into other ways of solving these problems to support the development of <a href="research/circle.html">sustainable bioprocesses</a>.</p>
+				<p>Contact me at <a href="mailto:n29leung@uwaterloo.ca">n29leung@uwaterloo.ca</a></p>
+				<ul class="actions">
+					<li><a href="https://www.linkedin.com/in/natalie-leung-642143212/" class="button">Profile</a></li>
+				</ul>
+			</div>
+		</div>
+	</section>
+</section>
+<section id="alumni-header">
+	<div class="inner">
+		<header class="major">
+			<h2>Alumni</h2>
+		</header>
+		<p>Former members of the research group.</p>
+	</div>
+</section>
+<section id="Alumni" class="spotlights">
+	<section id="Evelyn">
+		<a href="https://linkedin.com/in/egondosi/" class="image">
+			<img src="{% link assets/images/evelyn.jpg %}" alt="" data-position="center center" />
+		</a>
+		<div class="content">
+			<div class="inner">
+				<header class="major">
+					<h3>Evelyn Gondosiswanto</h3>
+				</header>
+				<p><i>MASc Student (Sept 2024 to Sept 2026)</i></p>
+				<p>My research focused on developing computational methods and tools for <a href="research/infiniteopt.html">infinite-dimensional optimization</a>, with interests including nonlinear model predictive control, <a href="https://doi.org/10.1016/j.dche.2025.100236">generalized disjunctive programming</a> and <a href="https://doi.org/10.1016/j.dche.2025.100236">GPU-accelerated optimization</a>. </p>
+				<p>Contact me at <a href="mailto:egondosi@uwaterloo.ca">egondosi@uwaterloo.ca</a></p>
+				<ul class="actions">
+					<li><a href="https://linkedin.com/in/egondosi/" class="button">Profile</a></li>
+				</ul>
+			</div>
+		</div>
+	</section>
+	<section id="Stefan">
+		<a href="https://linkedin.com/in/stefan-mazzadi" class="image">
+			<img src="{% link assets/images/stefan.jpg %}" alt="" data-position="center center" />
+		</a>
+		<div class="content">
+			<div class="inner">
+				<header class="major">
+					<h3>Stefan Mazzadi</h3>
+				</header>
+				<p><i>MASc Student (Sept 2024 to Sept 2026)</i></p>
+				<p>My research focused on developing optimization-based production scheduling tools and decision-support systems for industrial manufacturing operations, with interests including generalized disjunctive programming, mixed-integer programming, and hierarchical multi-objective optimization. My broader work spans computational optimization across multiple domains, including contributions to <a href="https://doi.org/10.1016/j.compchemeng.2025.109145">event-constrained programming</a> and sustainable agriculture through <a href="https://doi.org/10.1016/j.cep.2025.110446">optimized hydroponic operating strategies</a>. </p>
+				<p>Contact me at <a href="mailto:smazzadi@uwaterloo.ca">smazzadi@uwaterloo.ca</a></p>
+				<ul class="actions">
+					<li><a href="https://linkedin.com/in/stefan-mazzadi/" class="button">Profile</a></li>
 				</ul>
 			</div>
 		</div>
